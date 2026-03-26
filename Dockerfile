@@ -9,4 +9,4 @@ COPY . .
 RUN mkdir build
 WORKDIR /app/build
 
-RUN cmake .. && cmake
+RUN cmake .. && make
